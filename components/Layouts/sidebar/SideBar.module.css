@@ -1,0 +1,32 @@
+.custom-header :global(.accordion-button) {
+  border-radius: var(--borderRadius, 4px) !important;
+}
+.custom-header .title-badge-wrapper {
+  display: flex;
+  flex-grow: 1;
+  gap: 0.5rem;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-right: 0.5rem;
+}
+
+@media screen and (min-width: 400px) {
+  .custom-header .title-badge-wrapper {
+    flex-direction: row;
+  }
+}
+
+.custom-header .badge-wrapper {
+  display: flex;
+  margin-left: auto;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.custom-header .badge-wrapper > * {
+  margin-left: auto;
+}
+.custom-header :global(.accordion-button)::after {
+  margin-left: unset;
+}
+

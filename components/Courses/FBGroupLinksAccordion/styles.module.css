@@ -1,0 +1,38 @@
+
+.fb-group-links-wrapper {
+  border: unset;
+
+}
+.fb-group-links-wrapper :global(.accordion-item) {
+  border: unset;
+}
+.fb-group-links-wrapper :global(.accordion-button) {
+  font-weight: 700;
+  border-radius: var(--borderRadius) !important;
+  background-color: #f8f9f8;
+}
+.fb-group-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.fb-group-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.33rem;
+
+}
+
+.fb-group-link a {
+  white-space: nowrap;
+}
+.fb-group-link a:first-child {
+  white-space: nowrap;
+  font-weight: 600;
+}
+.fb-group-link a:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: underline;
+  margin-left: 2ch;
+}

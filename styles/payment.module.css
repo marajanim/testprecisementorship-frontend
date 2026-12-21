@@ -1,0 +1,33 @@
+.wrapper {
+  display: flex;
+  height: 80vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-continue {
+  width: fit-content;
+  background-color: var(--primaryColor);
+  border-radius: var(--borderRadius, 5px);
+  border: none;
+  color: white;
+  padding: 0.5rem 1rem;
+}
+.success-message,
+.failed-message,
+.cancelled-message {
+  font-size: large;
+  vertical-align: middle;
+}
+.success-message span {
+  color: var(--active);
+}
+
+.failed-message span {
+  color: var(--primaryColor);
+}
+
+.cancelled-message span {
+  color: #cead41;
+}

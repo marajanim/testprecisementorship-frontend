@@ -1,0 +1,93 @@
+.adminCourseForm {
+  & label {
+    width: 100%;
+  }
+}
+
+.catalogSection {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid #e5e1ea;
+  border-radius: 12px;
+  background: #faf9fc;
+
+  h5 {
+    margin: 0 0 4px;
+  }
+
+  small {
+    color: #6c6576;
+  }
+}
+
+.catalogFields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+
+  > label {
+    min-width: 0;
+    margin: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .catalogFields {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rollsSection {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+
+  & > label {
+    font-weight: bold;
+    font-size: 16px;
+  }
+  & > div {
+    display: flex;
+    gap: 1rem;
+    & > input {
+      width: min(100%, 400px);
+      padding: 1rem;
+      border-radius: var(--borderRadius, 4px);
+      height: 45px;
+      padding: 0 15px;
+      border: 1px solid var(--borderOutlineColor);
+    }
+  }
+}
+
+.fb-group-wrapper > label {
+  font-weight: bold;
+  font-size: 16px;
+  font-family: var(--ptSans);
+  margin-bottom: 0;
+}
+.fb-group-item-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 40px;
+  grid-template-areas:
+    'label button'
+    'link link';
+  gap: 1rem;
+  margin-bottom: 1rem;
+
+  label {
+    margin: unset;
+  }
+}
+
+.fb-group-item-wrapper :first-child {
+  grid-area: label;
+}
+
+.fb-group-item-wrapper :nth-child(2) {
+  grid-area: button;
+}
+.fb-group-item-wrapper :nth-child(3) {
+  grid-area: link;
+}

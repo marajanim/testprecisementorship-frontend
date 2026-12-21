@@ -1,0 +1,16 @@
+.date-title {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.date-picker.date-picker input {
+  height: 2.5rem;
+}
+
+.filter-button {
+  background-color: var(--primaryShadeColor);
+  color: var(--textColor, #222);
+  border-radius: var(--borderRadius);
+  border-color: transparent;
+  height: fit-content;
+}

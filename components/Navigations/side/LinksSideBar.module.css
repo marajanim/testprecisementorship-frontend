@@ -1,0 +1,27 @@
+.links-sidebar {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--primaryColor);
+  height: fit-content;
+  margin-inline: 1rem;
+  border-radius: var(--borderRadius, 8px);
+  min-width: 250px;
+  text-align: center;
+  overflow: hidden;
+  /* background-color: var(--borderOutlineColor); */
+}
+
+.link {
+  padding: 0.5rem;
+}
+
+.separator {
+  width: 100%;
+  height: 2px;
+  background-color: var(--primaryColor);
+}
+
+.active {
+  font-weight: bold;
+  background-color: var(--primaryShadeColor);
+}

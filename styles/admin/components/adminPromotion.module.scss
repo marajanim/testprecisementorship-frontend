@@ -1,0 +1,68 @@
+.promotion-wrapper {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  // & * {
+  //   outline: 1px solid red;
+  // }
+}
+
+.add-edit-promotion {
+  display: flex;
+}
+
+.add-edit-promotion-body {
+  overflow: auto;
+}
+
+.promotion-form-wrapper {
+  --gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  overflow-x: auto;
+}
+
+.date-picker-wrapper input {
+  cursor: pointer;
+}
+.date-picker-wrapper input:focus {
+  outline: 2px solid var(--primaryColor) !important;
+}
+.date-picker-wrapper input,
+.promo-code-all-wrapper input {
+  width: 100%;
+  height: 45px;
+  padding: 0 15px;
+  border-radius: var(--borderRadius, 5px);
+  border: 1px solid var(--borderOutlineColor);
+}
+.promo-code-all-wrapper > div {
+  height: 70px;
+  width: 33%;
+}
+.date-picker-label-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.date-picker-label-wrapper label,
+.promo-code-all-wrapper label,
+.promo-code-full label {
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 21px;
+}
+
+.promo-code-all-wrapper {
+  display: flex;
+  gap: 0.5rem;
+
+  & input {
+    width: 150px;
+  }
+}
+
+.promo-code-full pre {
+  margin: 0;
+}

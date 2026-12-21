@@ -1,0 +1,28 @@
+.infobox {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 85px;
+  border-style: solid;
+
+  border-radius: var(--borderRadius, 0px);
+  padding: 10px 5px;
+  border-color: #e5e5e5;
+  font-weight: 600;
+  margin-bottom: 30px;
+  background-color: white;
+}
+
+@media only screen and (max-width: 768px) {
+  .infobox {
+    position: -webkit-sticky;
+    position: sticky;
+    top: -64px;
+    border-style: solid;
+    border-radius: var(--borderRadius, 0px);
+    padding: 10px 5px;
+    border-color: #e5e5e5;
+    font-weight: 600;
+    margin-bottom: 30px;
+    background-color: white;
+  }
+}

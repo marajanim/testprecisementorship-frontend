@@ -1,0 +1,6 @@
+
+.video-carousel :global(.carousel-control-next),
+.video-carousel :global(.carousel-control-prev) {
+top:   30%;
+bottom: 30%;
+}

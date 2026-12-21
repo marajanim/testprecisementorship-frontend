@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pmacademy.app",
+      "sha256_cert_fingerprints": [
+        "20:2A:9B:92:09:11:31:F8:EA:EA:BF:6B:B9:7D:96:BB:73:08:A3:2D:D8:7B:B2:D9:F8:AD:95:7E:51:B2:81:06",
+        "F1:77:F7:C6:A4:22:42:09:09:E2:11:B4:A7:42:96:E2:E2:C2:E5:4A:A9:EF:CD:86:D0:8E:BA:82:90:AF:F3:27"
+      ]
+    }
+  }
+]

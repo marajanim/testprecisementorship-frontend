@@ -1,0 +1,153 @@
+.adminTable {
+  width: 100%;
+  min-height: 10rem;
+  padding-bottom: 20rem;
+  height: auto;
+  border: 1px solid var(--borderOutlineColor);
+  border-radius: var(--borderRadius, 12px);
+  overflow-x: auto;
+
+  &[data-natural-height] {
+    height: auto;
+    padding-bottom: unset;
+  }
+
+  &__query {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    & > div {
+      flex: 25% 0 0;
+    }
+
+    & > div:first-child {
+      flex: 1;
+    }
+  }
+
+  &__pagination {
+    margin-top: 2rem;
+    display: flex;
+
+    & > ul {
+      list-style: none;
+      display: flex;
+      padding-left: 0;
+      border-radius: var(--borderRadius, 8px);
+      overflow: hidden;
+
+      & > li {
+        border: none;
+        outline: none;
+        background: var(--primaryShadeColor);
+        width: 40px;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &.active {
+          background: var(--primaryColor);
+          color: #fff;
+        }
+
+        &:hover {
+          background: var(--primaryColor);
+          color: #fff;
+        }
+      }
+    }
+
+    & > button {
+      border: none;
+      outline: none;
+      background: var(--primaryShadeColor);
+      width: 40px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      &.active {
+        background: var(--primaryColor);
+        color: #fff;
+      }
+
+      &:hover {
+        background: var(--primaryColor);
+        color: #fff;
+      }
+    }
+  }
+
+  &__options {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+
+    & > span {
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+
+      &:hover {
+        background: var(--primaryShadeColor);
+        color: var(--primaryColor);
+      }
+    }
+  }
+
+  & > table {
+    width: 100%;
+    border-collapse: collapse;
+
+    & tr {
+      border-bottom: 1px solid var(--borderOutlineColor);
+    }
+
+    & > tbody > tr:last-child {
+      border-bottom: none;
+    }
+
+    & > thead > tr > th {
+      padding: 10px 10px;
+      font-size: 15px;
+      font-weight: bold;
+      color: var(--primaryColor);
+      border-radius: var(--borderRadius);
+      background-color: #fff;
+      position: sticky;
+      top: 0rem;
+
+      @media screen and (max-width: 576px) {
+        padding: 5px 10px;
+      }
+    }
+
+    & > tbody > tr {
+      &:hover {
+        background: var(--primaryShadeColor);
+      }
+      &.clickable {
+        cursor: pointer;
+      }
+    }
+
+    & > tbody > .highlighted_row {
+      box-shadow: inset 0px 0px 4px 2px var(--primaryColor);
+    }
+    & > tbody > tr > td {
+      padding: 15px 10px;
+      font-size: 16px;
+      font-weight: normal;
+      color: var(--textColor);
+
+      @media screen and (max-width: 576px) {
+        padding: 12px 10px;
+      }
+    }
+  }
+}

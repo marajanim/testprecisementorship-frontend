@@ -1,0 +1,220 @@
+/* Precise Mentorship redesign: shared styles, generated from the design artboards. */
+@font-face{font-family:"LiShamim";src:url(/fonts/pm/LiShamim.ttf) format("truetype");font-weight:400;font-display:swap;unicode-range:U+0980-09FF,U+200C-200D,U+25CC}
+@font-face{font-family:"LiPurno";src:url(/fonts/pm/LiPurno.ttf) format("truetype");font-weight:400;font-display:swap;unicode-range:U+0980-09FF,U+200C-200D,U+25CC}
+/* The old theme's global rules must not leak into redesigned screens: inside .pmx every element
+   falls back to browser defaults, and only the design's own inline styles and classes apply.
+   Wrap an old component in .pmx-keep to opt it out. */
+.pmx :not(svg, svg *, .pmx-keep, .pmx-keep *){all:revert}
+.pmx :not(svg, svg *, .pmx-keep, .pmx-keep *)::before,.pmx :not(svg, svg *, .pmx-keep, .pmx-keep *)::after{all:revert}
+/* A few old theme rules use !important on plain elements; undo them inside the redesign. */
+.pmx blockquote{padding:0!important;text-align:inherit!important}
+.pmx blockquote p{font-size:inherit!important}
+.pmx a:focus-visible,.pmx button:focus-visible,.pmx input:focus-visible,.pmx select:focus-visible,.pmx textarea:focus-visible{outline:2px solid #EC3C31!important;outline-offset:2px}
+.pmx{line-height:normal;font-size:16px;text-align:left}
+.pmx{margin:0;font-family:Inter,LiPurno,sans-serif;color:#221638;font-synthesis:none;-webkit-font-smoothing:antialiased}
+.pmx a{color:#C9281E}
+.pmx a:hover{color:#A3201A}
+.pmx a:focus-visible,.pmx button:focus-visible,.pmx input:focus-visible{outline:2px solid #EC3C31;outline-offset:2px}
+.pmx .pm-bp:hover{background:#A3201A!important;color:#FFFFFF!important}
+.pmx .pm-bw:hover{background:#F5F1F9!important}
+.pmx .pm-bo:hover{background:rgba(255,255,255,0.1)!important}
+.pmx .pm-nl:hover{color:#C9281E!important}
+.pmx .pm-np:hover{background:#F5F1F9!important;color:#C9281E!important}
+.pmx .pm-ln:hover{color:#FFFFFF!important;text-decoration:underline!important}
+.pmx .pm-chip:hover{border-color:#C9281E!important;color:#C9281E!important}
+.pmx .pm-lift{transition:box-shadow .2s,transform .2s}
+.pmx .pm-lift:hover{box-shadow:0 18px 40px rgba(34,22,56,0.14)!important;transform:translateY(-3px)}
+.pmx .pm-mob{display:none!important}
+.pmx .pm-pmk{width:36px;height:36px}
+.pmx .pm-tabv2:hover{background:#F5F1F9!important;color:#C9281E!important}
+.pmx .pm-bgrid{grid-template-columns:minmax(0,1fr) 380px;grid-template-areas:"m s"}
+.pmx .pm-bside{grid-area:s}
+.pmx .pm-bmain{grid-area:m}
+.pmx .pm-cgrid{grid-template-columns:260px minmax(0,1fr)}
+.pmx .pm-qt{font-family:Inter,LiPurno,sans-serif}
+.pmx .pm-fg{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pmx .pm-sel:hover,.pmx .pm-inp:hover{background:#F5F1F9!important;border-color:#E9E1F1!important}
+.pmx .pm-inp:focus,.pmx .pm-sel:focus-visible{background:#FFFFFF!important;border-color:#C9281E!important;box-shadow:0 0 0 4px rgba(34,22,56,0.12)!important}
+.pmx .pm-inp::placeholder{color:#716B7D}
+.pmx .pm-eye:hover{background:#F5F1F9!important;color:#C9281E!important}
+.pmx .pm-tabv:hover{background:#F5F1F9!important;color:#C9281E!important}
+.pmx .pm-pg:hover{border-color:#C9281E!important;color:#C9281E!important}
+.pmx .pm-navi:hover{background:#F5F1F9!important;color:#C9281E!important}
+.pmx .pm-row:hover{background:#FAF8FC!important}
+.pmx .pm-ib:hover{background:#F5F1F9!important;color:#C9281E!important}
+.pmx .pm-qopt:hover{border-color:#F4A39C!important}
+.pmx .pm-lsn:hover{background:#F5F1F9!important}
+@media (max-width:1023px){
+.pmx .pm-g2{grid-template-columns:minmax(0,1fr)!important}
+.pmx .pm-g3,.pmx .pm-g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.pmx .pm-gf{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.pmx .pm-ss{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.pmx .pm-dg{grid-template-columns:minmax(0,1fr)!important}
+}
+@media (max-width:767px){
+.pmx .pm-desk{display:none!important}
+.pmx .pm-mob{display:flex!important}
+.pmx .pm-wrap{padding-left:20px!important;padding-right:20px!important}
+.pmx .pm-sec{padding-top:64px!important;padding-bottom:64px!important}
+.pmx .pm-td{font-size:40px!important}
+.pmx .pm-th2{font-size:32px!important}
+.pmx .pm-g3,.pmx .pm-g4,.pmx .pm-gf{grid-template-columns:minmax(0,1fr)!important}
+.pmx .pm-lg{height:22px!important}
+.pmx .pm-pmk{width:30px!important;height:30px!important}
+.pmx .pm-wmk{font-size:17px!important}
+.pmx .pm-wpk{font-size:12px!important}
+.pmx .pm-bgrid{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"s" "m"!important}
+.pmx .pm-bside{position:static!important;margin-top:0!important}
+.pmx .pm-cgrid{grid-template-columns:minmax(0,1fr)!important}
+.pmx .pm-catl{flex-direction:row!important;flex-wrap:wrap}
+.pmx .pm-eq{font-size:52px!important}
+.pmx .pm-c3{grid-template-columns:minmax(0,1fr)!important}
+.pmx .pm-bh{padding:128px 0 56px!important}
+.pmx .pm-stats>div.pm-stc{grid-column:auto!important;flex-direction:column;align-items:flex-start!important;gap:12px!important;padding:18px!important}
+.pmx .pm-stc .pm-sn{font-size:26px!important}
+.pmx .pm-fcap{flex-wrap:wrap}
+.pmx .pm-fcap>a{margin-left:58px}
+.pmx .pm-fg{grid-template-columns:minmax(0,1fr)!important}
+.pmx .pm-span2m{grid-column:auto!important}
+.pmx .pm-split{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}
+.pmx .pm-fpad{padding:40px 20px 56px!important}
+.pmx .pm-tl{flex-direction:row!important;overflow-x:auto}
+.pmx .pm-tl>a{flex-shrink:0}
+.pmx .pm-apad{padding:24px 20px!important}
+.pmx .pm-tb{border-radius:24px!important}
+.pmx .pm-hero{padding-top:132px!important}
+.pmx .pm-hd{padding:12px 12px 0!important}
+.pmx .pm-hb{display:flex!important;justify-content:space-between;gap:8px!important;padding:0 6px 0 16px!important;height:62px!important}
+.pmx .pm-hb .pm-lg{height:19px!important}
+.pmx .pm-sb{height:44px!important;padding:0 16px!important}
+.pmx .pm-hb .pm-mob{width:44px!important;height:44px!important}
+.pmx .pm-wm{font-size:64px!important}
+.pmx .pm-fl{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:32px 20px!important}
+.pmx .pm-s2{grid-column:auto!important}
+.pmx .pm-col{flex-direction:column!important;align-items:stretch!important}
+.pmx .pm-col>a{box-sizing:border-box;width:100%}
+.pmx .pm-col>input{flex:none!important;width:100%}
+.pmx .pm-hc{padding:20px 16px!important;border-radius:24px!important}
+.pmx .pm-off{margin-left:0!important}
+.pmx .pm-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.pmx .pm-stats>div:first-child{grid-column:span 2}
+.pmx .pm-pad{padding:28px 20px!important}
+.pmx .pm-hide-m{display:none!important}
+.pmx .pm-tnav{padding:0 16px!important;height:64px!important}
+.pmx .pm-mainp{padding:20px 16px 110px!important}
+.pmx .pm-pt{font-size:28px!important}
+.pmx .pm-ban{grid-template-columns:minmax(0,1fr)!important;padding:20px!important}
+.pmx .pm-ban p.pm-bt{font-size:24px!important}
+.pmx .pm-ss{gap:10px!important}
+.pmx .pm-tbar{flex-direction:column;align-items:flex-start!important}
+.pmx .pm-qh{padding:10px 16px!important;gap:12px!important}
+.pmx .pm-qm{padding:28px 16px 32px!important}
+.pmx .pm-qt{font-size:24px!important}
+.pmx .pm-qf{padding:12px 16px!important}
+.pmx .pm-vp{border-radius:0!important;margin:0 -16px!important}
+.pmx .pm-tabsx{overflow-x:auto}
+.pmx .pm-tabsx>*{flex-shrink:0}
+.pmx .pm-pg2{grid-template-columns:minmax(0,1fr)!important}
+}
+/* Hand-written additions for the live pages (not in the design files). */
+@keyframes pmspin{to{transform:rotate(360deg)}}
+.pmx .pm-actions{display:flex;flex-direction:column;gap:10px}
+.pmx .pm-actions button[data-full]{height:56px;border-radius:999px;background:#C9281E;color:#FFFFFF;font:600 17px Inter,LiPurno,sans-serif;gap:8px;box-shadow:none}
+.pmx .pm-actions button[data-full]:hover{background:#A3201A}
+.pmx .pm-actions button[data-full]::before{display:none}
+.pmx .pm-actions form{display:flex;flex-direction:column;gap:10px}
+.pmx .pm-desc{font-size:16px;line-height:1.75;color:#221638}
+.pmx .pm-player .pmx-keep{font-family:Inter,LiPurno,sans-serif}
+.pmx .pm-player-main video,.pmx .pm-player-main iframe,.pmx .pm-player-main .plyr{border-radius:24px;overflow:hidden}
+@media (max-width:1023px){.pmx .pm-player{grid-template-columns:minmax(0,1fr)!important}}
+/* Admin panel frame (components/pm/admin/AdminShell.jsx), from the ADash / ACoursesCollapsed / ACoursesTablet / AMenuMobile boards. */
+.pmx.pma .pma-si{transition:background .15s,color .15s}
+.pmx.pma .pma-si:not(.pma-on):hover{background:#F5F1F9!important;color:#C9281E!important}
+.pmx.pma .pma-mi:hover{background:#F5F1F9!important}
+.pmx.pma .pma-side{transition:width .2s ease,transform .2s ease}
+.pmx.pma .pma-gd{display:none}
+.pmx.pma .pma-cic{transition:transform .2s}
+@media (min-width:1024px){
+.pmx.pma.pma-col .pma-side{width:84px!important}
+.pmx.pma.pma-col .pma-lbl{display:none!important}
+.pmx.pma.pma-col .pma-gd{display:block}
+.pmx.pma.pma-col .pma-si{justify-content:center;padding:0!important}
+.pmx.pma.pma-col .pma-cic{transform:rotate(180deg)}
+.pmx.pma.pma-col .pma-brand{justify-content:center}
+}
+@media (min-width:768px) and (max-width:1023px){
+.pmx.pma .pma-side{width:84px!important}
+.pmx.pma .pma-lbl{display:none!important}
+.pmx.pma .pma-gd{display:block}
+.pmx.pma .pma-si{justify-content:center;padding:0!important}
+.pmx.pma .pma-brand{justify-content:center}
+.pmx.pma .pma-ctog{display:none!important}
+.pmx.pma .pma-hd{padding:0 24px!important}
+.pmx.pma .pma-main{padding:24px 24px 48px!important}
+}
+@media (max-width:767px){
+.pmx.pma .pma-lay{grid-template-columns:minmax(0,1fr)!important}
+.pmx.pma .pma-side{position:fixed!important;left:0;top:0;bottom:0;height:auto!important;z-index:70;width:288px!important;transform:translateX(-105%);box-shadow:0 24px 60px rgba(15,23,42,0.28)}
+.pmx.pma.pma-open .pma-side{transform:none}
+.pmx.pma.pma-open .pma-scrim{display:block!important}
+.pmx.pma .pma-close{display:flex!important}
+.pmx.pma .pma-ctog{display:none!important}
+.pmx.pma .pma-dtop{display:none!important}
+.pmx.pma .pma-mtop{display:flex!important}
+.pmx.pma .pma-hide-m{display:none!important}
+.pmx.pma .pma-hd{padding:0 16px!important;height:64px!important}
+.pmx.pma .pma-main{padding:20px 16px 40px!important}
+}
+/* Admin dashboard grids (pages/admin/dashboard) */
+@media (max-width:1199px){.pmx.pma .pma-k4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pmx.pma .pma-a2{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:767px){.pmx.pma .pma-firstm{order:-1}.pmx.pma .pma-a2{display:flex!important;flex-direction:column}.pmx.pma .pma-kn{font-size:24px!important}}
+@media (max-width:420px){.pmx.pma .pma-k4{grid-template-columns:minmax(0,1fr)!important}}
+/* Admin Courses list (pages/admin/courses) */
+.pmx.pma .pmc-chip:hover{border-color:#C9281E!important;color:#C9281E!important}
+.pmx.pma .pmc-primary:hover{background:#A3201A!important}
+.pmx.pma .pmc-row:hover{background:#FCFBFD}
+@media (max-width:1023px){
+.pmx.pma .pmc-head{display:none!important}
+.pmx.pma .pmc-row{grid-template-columns:auto auto 1fr!important;row-gap:8px!important;column-gap:10px!important}
+.pmx.pma .pmc-title,.pmx.pma .pmc-instr{grid-column:1 / -1}
+.pmx.pma .pmc-instr{font-size:13px!important}
+}
+/* Admin course form (components/admin/CourseForm.jsx) */
+.pmx.pma .pmf-drop:hover{border-color:#EC3C31!important}
+.pmx.pma input:focus,.pmx.pma textarea:focus{border-color:#EC3C31!important;box-shadow:0 0 0 3px rgba(236,60,49,0.15)}
+@media (max-width:1100px){.pmx.pma .pmf-grid{grid-template-columns:minmax(0,1fr)!important}.pmx.pma .pmf-side{position:static!important}}
+@media (max-width:640px){.pmx.pma .pmf-row{grid-template-columns:minmax(0,1fr)!important}.pmx.pma .pmf-fb{grid-template-columns:minmax(0,1fr) auto!important}.pmx.pma .pmf-fb>input:nth-child(2){grid-column:1}}
+/* Admin Add-ons (pages/admin/addons) */
+@media (max-width:1100px){.pmx.pma .pma-ad{grid-template-columns:minmax(0,1fr)!important}.pmx.pma .pma-ad>form{order:-1}}
+/* Admin Exams (pages/admin/exams, components/admin/exams) */
+.pmx.pma .pma-only-m{display:none}
+.pmx.pma .pme-q:hover{border-color:#DCD5E6!important}
+@media (max-width:1023px){
+.pmx.pma .pme-row{grid-template-columns:minmax(0,1fr) auto!important}
+.pmx.pma .pme-row>*{grid-column:1 / -1}
+.pmx.pma .pme-row>.pmc-title{grid-column:1;grid-row:1}
+.pmx.pma .pme-row>.pmc-menu{grid-column:2;grid-row:1}
+.pmx.pma .pma-only-m{display:inline}
+.pmx.pma .pme-grid{grid-template-columns:minmax(0,1fr)!important}
+.pmx.pma .pme-k4{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.pmx.pma .pme-res{grid-template-columns:minmax(0,1fr) auto!important}
+.pmx.pma .pme-res>*{grid-column:1 / -1}
+.pmx.pma .pme-res>.pme-who{grid-column:1;grid-row:1}
+.pmx.pma .pme-res>.pme-act{grid-column:2;grid-row:1}
+.pmx.pma .pme-log{grid-template-columns:minmax(0,1fr)!important;row-gap:4px!important}
+}
+@media (max-width:640px){.pmx.pma .pme-opts{grid-template-columns:minmax(0,1fr)!important}}
+/* Admin buttons keep their own look when disabled (global.scss paints every disabled button grey). */
+.pmx.pma button:disabled:not(.pmx-keep *){background:var(--pmk-bg,lightgrey)!important;border:var(--pmk-bd,1px solid lightgrey)!important}
+@media (min-width:1024px){.pmx .pm-player-side{position:sticky;top:96px;max-height:calc(100vh - 120px);overflow-y:auto;scrollbar-width:thin}}
+.pmx .pm-player-side input[type=search]:focus{border-color:#C9281E!important;background:#fff!important}
+.pmx .pm-player-main button:disabled{pointer-events:none}
+@media (max-width:640px){.pmx .pm-player-nav{width:100%}.pmx .pm-player-nav button{flex:1}}
+/* Admin Orders (pages/admin/orders) */
+@media (max-width:1100px){
+.pmx.pma .pmo-head{display:none!important}
+.pmx.pma .pmo-row{grid-template-columns:minmax(0,1fr) auto!important;row-gap:8px!important}
+.pmx.pma .pmo-row>*{grid-column:1 / -1}
+.pmx.pma .pmo-row>.pmo-who{grid-column:1;grid-row:1}
+.pmx.pma .pmo-row>.pmo-act{grid-column:1 / -1;justify-content:flex-start!important}
+}

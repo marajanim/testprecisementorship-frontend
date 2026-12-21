@@ -1,0 +1,43 @@
+.filters {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.filters span {
+  align-self: center;
+}
+.filters > button,
+.filters > * > button,
+.filters .select-control {
+  background-color: var(--primaryShadeColor);
+  color: var(--textColor, #222);
+  border-radius: var(--borderRadius, 12px);
+  border-color: transparent;
+  height: fit-content;
+}
+
+.filters .select-menu {
+  border-radius: var(--borderRadius, 4px);
+  overflow: hidden;
+}
+
+.filters .amount-wrapper {
+  white-space: nowrap;
+  display: flex;
+  gap: 0.5rem;
+  width: 30ch;
+}
+
+.filters > .break {
+  height: 0;
+  flex-basis: 100%;
+  display: none;
+}
+
+@media (min-width: 1340px) {
+  .filters > .break {
+    display: inline;
+  }
+}

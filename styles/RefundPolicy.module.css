@@ -1,0 +1,28 @@
+.wrapper {
+  padding: 2rem;
+  min-height: 50vh;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.link-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  @media screen and (min-width: 576px) {
+    flex-direction: row;
+  }
+}
+
+.link-wrapper span {
+  font-weight: bold;
+}
+
+.link-wrapper a {
+  color: var(--primaryColor);
+  text-decoration: underline;
+}

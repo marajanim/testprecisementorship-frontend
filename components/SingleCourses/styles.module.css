@@ -1,0 +1,92 @@
+.save_free_student_form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.save_free_student_form label {
+  text-transform: capitalize;
+}
+
+.promo-details-card {
+  padding: 2rem;
+  margin-block: 1rem;
+  background-color: #f8f9f8;
+  border-radius: var(--borderRadius);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.promo-details-card > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.promo-details-card > div > label {
+  font-weight: 700;
+}
+
+.promo-code > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem !important;
+}
+
+.promo-link > a {
+  width: 100%;
+}
+
+.discount {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.discount > span {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--placeholderColor, #ccc);
+}
+
+:global(.info).info-wrapper {
+  padding: 1.5rem 1rem;
+}
+
+.form-discount {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.form-element {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.25rem;
+}
+
+.mentor-names {
+  margin: 8px 0 0;
+  color: #5c5668;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.course-preview {
+  margin-bottom: 28px;
+}
+
+.course-preview iframe {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.old-price {
+  display: block;
+  color: #6b6578;
+  font-size: 15px;
+  font-weight: 500;
+}

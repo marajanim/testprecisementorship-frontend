@@ -1,0 +1,35 @@
+.modal-video-title {
+  font-size: 1.5rem;
+}
+
+
+.modal-video-dialog {
+  inset: 0;
+  position: absolute;
+  display: grid;
+  place-items: center;
+  max-width: 90%;
+
+}
+
+@media screen and (min-width: 768px) {
+  .modal-video-dialog {
+    max-width: 80%;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .modal-video-dialog {
+    max-width: 60%;
+  }
+}
+
+.modal-video-body {
+  margin: auto;
+  width: 100%;
+}
+.modal-video-body > :first-child {
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+  }
+
+

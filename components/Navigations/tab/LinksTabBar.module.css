@@ -1,0 +1,28 @@
+.wrapper {
+  display: flex;
+  width: fit-content;
+  /* background-color: var(--primaryShadeColor); */
+  border-radius: var(--borderRadius, 8px);
+  gap: 1.3rem;
+  /* hacky solution */
+  flex-wrap: wrap;
+  padding-block: 0.65rem;
+  /* padding-inline: 1rem; */
+  margin-bottom: 1rem;
+  font-size: large;
+  font-weight: 300;
+}
+
+.separator {
+  align-self: center;
+  height: 1.5rem;
+  width: 3px;
+  background-color: var(--primaryColor);
+}
+
+.active {
+  font-weight: 400;
+  color: var(--primaryColor);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}

@@ -1,0 +1,83 @@
+.btn {
+  --animation-bg: var(--darkPurpleColor);
+  --pad: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  color: #ffffff;
+  background: var(--primaryColor);
+  border-radius: var(--borderRadius, 5px);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: var(--pad);
+}
+
+.btn[data-full] {
+  width: 100%;
+}
+.btn[data-fit] {
+  width: fit-content;
+}
+.btn[data-fixed-height] {
+  height: 45px;
+}
+
+.btn[data-bg-animate] {
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+}
+.btn[data-bg-animate]::before {
+  content: '';
+  position: absolute;
+  background: var(--animation-bg);
+  z-index: -2;
+  border-radius: 999px;
+  top: 70%;
+  left: 30%;
+  width: 0px;
+  height: 0px;
+  transform: translate(-50%, -50%);
+  transition: width 0.5s ease-in-out, height 0.5s ease-in-out;
+}
+
+.btn[data-bg-animate]:hover::before {
+  width: 225%;
+  height: 40rem;
+}
+
+.btn[data-bg-animate]:hover {
+  color: white;
+}
+
+.btn[data-variant='outlined'] {
+  background: transparent;
+  color: var(--primaryColor);
+  border: 2px solid var(--primaryColor);
+  --animation-bg: var(--primaryColor);
+}
+
+.btn:is(:focus, :active) {
+  outline: 2px solid var(--primaryColor50) !important;
+}
+
+.btn[data-variant='icon']:is(:focus, :active) {
+  outline: 2px solid var(--primaryColor) !important;
+}
+
+.btn[data-variant='icon'],
+.btn[data-variant='ghost'] {
+  background: transparent;
+  color: var(--placeholderColor, grey);
+}
+
+.btn[data-variant='icon'] {
+  --pad: initial;
+}
+
+.btn:disabled {
+  pointer-events: none;
+  background: var(--bodyBackground) !important;
+  color: var(--placeholderColor);
+}
