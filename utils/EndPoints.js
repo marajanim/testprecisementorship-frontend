@@ -1,4 +1,7 @@
-const base = process.env.NEXT_PUBLIC_API_URI
+// All data is sample data answered in the browser: see demo/README.md
+import '@/demo/adapter'
+
+const base = '/demo-api'
 
 // auth
 export const StudentSignInEnd = base + '/student/signin'

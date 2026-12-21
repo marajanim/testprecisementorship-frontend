@@ -68,4 +68,12 @@ node_modules/
 # # Sentry
 # .sentryclirc
 
-.env.local
+
+# Settings and secrets never belong in this repository
+.env*
+*.pem
+*.key
+secrets/
+credentials*
+.vercel
+.DS_Store

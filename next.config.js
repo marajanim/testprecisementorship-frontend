@@ -12,6 +12,8 @@ if (Number(process.versions.node.split('.')[0]) >= 21) {
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Used in the links the site copies for sharing.
+  env: { NEXT_PUBLIC_Frontend_URI: 'http://localhost:3000' },
   sassOptions: {
     includePaths: [path.join(__dirname, 'styles')],
   },

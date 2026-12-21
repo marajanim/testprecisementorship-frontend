@@ -34,7 +34,13 @@ export async function getServerSideProps() {
 
 // The redesigned home page. If an admin has written their own Home page HTML
 // (Admin > Site), that page is shown instead, as before.
-const Home = ({ courses, homeHtml }) => {
+const Home = ({ courses: firstCourses, homeHtml: firstHtml }) => {
+  const [courses, setCourses] = React.useState(firstCourses)
+  const [homeHtml, setHomeHtml] = React.useState(firstHtml)
+  React.useEffect(() => {
+    axios.get(GetCourseEnd).then((res) => setCourses(res.data))
+    axios.get(GetStaticEnd).then((res) => setHomeHtml(res.data.home_html?.trim() || null))
+  }, [])
   if (homeHtml) {
     return (
       <React.Fragment>

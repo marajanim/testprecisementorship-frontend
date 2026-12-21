@@ -16,7 +16,6 @@ if not exist node_modules\dompurify (
     exit /b 1
   )
 )
-if not exist .env.local copy .env.example .env.local >nul
 echo.
 echo Starting the website at http://localhost:3000  ^(close this window to stop^)
 call npm run dev
